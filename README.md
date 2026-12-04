@@ -2,6 +2,13 @@
 
 Detektor + klasyfikator znaków drogowych (PyTorch → TensorFlow Lite, na telefon).
 
+Projekt zespołowy (2 osoby).
+
+Damian Raczyński (@dmnrcznskk) – całość części ML: przygotowanie danych, ujednolicona taksonomia klas, trening i ewaluacja wszystkich modeli (klasyfikatory + detektory YOLO), eksperymenty, eksport do TFLite.
+Oskar Tarka – aplikacja mobilna (Flutter) wykorzystująca wytrenowane modele.
+
+To repozytorium jest forkiem projektu zespołowego.
+
 ## Status
 
 Obecny etap: **przygotowanie danych** (zakończone dla wybranych datasetów).
